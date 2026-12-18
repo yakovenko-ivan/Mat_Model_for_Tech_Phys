@@ -17,14 +17,15 @@
   * [Часть 2.](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_2.ipynb) Подходы к  получению конечно-разностных аппроксимаций
   * [Часть 3.](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_3.ipynb) Построение конечно-разностных схем для уравнения адвекции 
   * [Часть 4.](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_4.ipynb) Анализ свойств конечно-разностных схем 
-  * [Часть 5.](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_5.ipynb) Эллиптические и параболические уравнения
-  * [Часть 6.](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_6.ipynb) Квазилинейное уравнение переноса
+  * [Часть 4.+](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_4_appendix.ipynb) Эллиптические и параболические уравнения
+  * [Часть 5.](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_5.ipynb) Квазилинейное уравнение переноса
+  * [Часть 6.](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_5.ipynb) Метод конечных объёмов. Метод Годунова. TVD-схемы и монотонизаторы
   * [Часть 7.](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_7.ipynb) Метод КАБАРЕ для уравнений и систем гиперболического типа
   * [Часть 8.](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_8.ipynb) Метод крупных частиц
  
 ## Домашнее задание 
 * [Проект №1](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/assignment/Assignment%231_2022.pdf) на тему "Конечно-разностные методы"
-* [Проект №2](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/assignment/Assignment%232_2021.pdf) на тему "Распад произвольного разрыва в политропном газе"
+* [Проект №2](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/HW_1_6_FVM_TVD.ipynb) на тему "Метод конечных объёмов. Приближённые решатели задачи Римана и TVD-схемы"
  
   
  ___
