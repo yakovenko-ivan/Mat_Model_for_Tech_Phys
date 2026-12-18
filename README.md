@@ -19,7 +19,7 @@
   * [Часть 4.](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_4.ipynb) Анализ свойств конечно-разностных схем 
   * [Часть 4.+](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_4_appendix.ipynb) Эллиптические и параболические уравнения
   * [Часть 5.](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_5.ipynb) Квазилинейное уравнение переноса
-  * [Часть 6.](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_5.ipynb) Метод конечных объёмов. Метод Годунова. TVD-схемы и монотонизаторы
+  * [Часть 6.](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_6.ipynb) Метод конечных объёмов. Метод Годунова. TVD-схемы и монотонизаторы
   * [Часть 7.](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_7.ipynb) Метод КАБАРЕ для уравнений и систем гиперболического типа
   * [Часть 8.](https://github.com/yakovenko-ivan/Mat_Model_for_Tech_Phys/blob/master/files/Lesson_1/Lesson_1_8.ipynb) Метод крупных частиц
  
